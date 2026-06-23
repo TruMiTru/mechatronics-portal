@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mechatronics Engineering Portal | Undergraduate Program</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Official student portal for the Undergraduate Mechatronics Engineering program. Access academic regulations, forms, curriculum structures, and FAQs.">
+  <meta name="keywords"
+    content="Mechatronics, Engineering, Undergraduate, Portal, Academic Regulations, Student Forms, Curriculum, FAQ">
+
+  <!-- Google Fonts for High-Tech Vibe -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fff7ed',
+              100: '#ffedd5',
+              200: '#fed7aa',
+              300: '#fdba74',
+              400: '#fb923c',
+              500: '#f97316', // Core Mechatronics Orange
+              600: '#ea580c', // Deep Orange
+              700: '#c2410c',
+              800: '#9a3412',
+              900: '#7c2d12',
+              950: '#431407',
+            },
+            cyber: {
+              bg: '#05070c',
+              card: '#0c111d',
+              border: '#1f2937',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            tech: ['Space Grotesk', 'sans-serif'],
+            mono: ['Fira Code', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Scrollbar & Grid Styles -->
+  <style>
+    .bg-tech-grid {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(249, 115, 22, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(249, 115, 22, 0.04) 1px, transparent 1px);
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #05070c;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #1f2937;
+      border-radius: 4px;
+      border: 2px solid #05070c;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #f97316;
+    }
+  </style>
+</head>
+
+<body
+  class="bg-cyber-bg text-slate-200 min-h-screen font-sans bg-tech-grid antialiased selection:bg-brand-500 selection:text-white">
+
+  <!-- HUD Top Bar -->
+  <div
+    class="w-full bg-brand-950/80 border-b border-brand-500/20 px-4 py-1.5 text-[10px] font-mono text-brand-400 tracking-wider flex justify-between items-center backdrop-blur-sm">
+    <div class="flex items-center gap-2">
+      <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+      <span>SYSTEM: ACTIVE</span>
+      <span class="text-slate-500">|</span>
+      <span>SECTOR: UNDERGRADUATE_PORTAL_V1.1</span>
+    </div>
+    <div class="hidden md:flex gap-4">
+      <span>LOC: /ROOT/MECHATRONICS_ENG</span>
+      <span>UTC_TIME: 2026-06-23 22:40</span>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+    <!-- Bold Orange Header Banner -->
+    <header
+      class="relative overflow-hidden rounded-2xl border border-brand-500/30 shadow-[0_0_35px_rgba(249,115,22,0.25)] bg-gradient-to-r from-brand-600 via-brand-500 to-amber-500 p-8 md:p-12 text-white">
+      <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-white/10 blur-[100px]"></div>
+
+      <div class="absolute top-4 left-4 w-4 h-4 border-t-2 border-l-2 border-white/50"></div>
+      <div class="absolute top-4 right-4 w-4 h-4 border-t-2 border-r-2 border-white/50"></div>
+      <div class="absolute bottom-4 left-4 w-4 h-4 border-b-2 border-l-2 border-white/50"></div>
+      <div class="absolute bottom-4 right-4 w-4 h-4 border-b-2 border-r-2 border-white/50"></div>
+
+      <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div>
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-xs font-semibold text-brand-50 mb-3 tracking-wide uppercase font-tech">
+            <svg class="w-4 h-4 animate-spin" style="animation-duration: 6s;" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            Department of Mechatronics & Control Systems
+          </div>
+          <h1 class="text-3xl md:text-5xl font-black tracking-tight text-white font-tech leading-none">
+            MECHATRONICS ENGINEERING PORTAL
+          </h1>
+          <p class="mt-3 text-brand-50 text-sm md:text-base max-w-2xl font-light">
+            Centralized hub for undergraduate student resources. Review program syllabi, academic regulations, essential
+            forms, and immediate guides for control systems, robotics, and automation pathways.
+          </p>
+        </div>
+        <div class="hidden lg:block shrink-0 bg-white/10 p-4 rounded-xl border border-white/20 backdrop-blur-md">
+          <div class="grid grid-cols-2 gap-4 text-xs font-mono">
+            <div>
+              <span class="text-brand-100 block">ENROLLED STUDENTS</span>
+              <span class="text-white font-semibold text-sm">482 Active</span>
+            </div>
+            <div>
+              <span class="text-brand-100 block">MIN CREDITS REQ.</span>
+              <span class="text-white font-semibold text-sm">140 Credits</span>
+            </div>
+            <div>
+              <span class="text-brand-100 block">LAB STATUS</span>
+              <span class="text-emerald-300 font-semibold text-sm">90% Operational</span>
+            </div>
+            <div>
+              <span class="text-brand-100 block">SUPPORT HOURS</span>
+              <span class="text-white font-semibold text-sm">09:00 - 17:00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 'Live Search' Input Bar -->
+    <div class="bg-cyber-card border border-slate-800 rounded-xl p-4 shadow-xl">
+      <div class="relative w-full">
+        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-500">
+          <svg class="h-5 w-5 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+        </div>
+        <input type="text" id="live-search"
+          placeholder="Type search terms to filter all regulations, forms, and questions in real-time..."
+          class="block w-full pl-12 pr-24 py-3.5 bg-cyber-bg border border-slate-800 rounded-lg text-slate-100 placeholder-slate-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 text-sm sm:text-base font-light transition-all" />
+        <div class="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none">
+          <span class="px-2 py-1 rounded text-[10px] font-mono bg-slate-800 border border-slate-700 text-slate-400">
+            ESC to clear
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Layout -->
+    <main class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+      <!-- Left Column: Tabs and Core Content -->
+      <section class="lg:col-span-8 space-y-6">
+
+        <div class="bg-cyber-card border border-slate-800 rounded-xl overflow-hidden shadow-xl">
+          <nav class="flex flex-wrap border-b border-slate-800" aria-label="Tabs" id="portal-tabs">
+            <button data-tab="academicRegulations"
+              class="tab-link active-tab flex-1 min-w-[120px] py-4 px-3 text-center border-b-2 border-brand-500 font-tech text-xs sm:text-sm font-medium text-brand-400 hover:text-brand-300 transition-all duration-200">
+              Academic Regulations
+            </button>
+            <button data-tab="forms"
+              class="tab-link flex-1 min-w-[120px] py-4 px-3 text-center border-b-2 border-transparent font-tech text-xs sm:text-sm font-medium text-slate-400 hover:text-slate-200 hover:border-slate-700 transition-all duration-200">
+              Forms
+            </button>
+            <button data-tab="curriculumDocuments"
+              class="tab-link flex-1 min-w-[120px] py-4 px-3 text-center border-b-2 border-transparent font-tech text-xs sm:text-sm font-medium text-slate-400 hover:text-slate-200 hover:border-slate-700 transition-all duration-200">
+              Curriculum & Documents
+            </button>
+            <button data-tab="faq"
+              class="tab-link flex-1 min-w-[120px] py-4 px-3 text-center border-b-2 border-transparent font-tech text-xs sm:text-sm font-medium text-slate-400 hover:text-slate-200 hover:border-slate-700 transition-all duration-200">
+              FAQs
+            </button>
+          </nav>
+
+          <div class="p-6 md:p-8 min-h-[350px]">
+            <div id="results-count" class="text-xs text-slate-500 mb-6 font-mono">
+              Loading resource indexes...
+            </div>
+
+            <div id="content-container" class="space-y-4">
+              <!-- Populated via JS -->
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Right Column: Sidebar -->
+      <aside class="lg:col-span-4 sticky top-6 self-start space-y-6">
+
+        <!-- Quick Links -->
+        <div class="bg-cyber-card border border-slate-800 rounded-xl p-6 shadow-xl relative overflow-hidden">
+          <div class="absolute -top-10 -right-10 w-24 h-24 rounded-full bg-brand-500/5 blur-2xl"></div>
+          <h2
+            class="text-md font-semibold text-white font-tech tracking-wider uppercase border-l-2 border-brand-500 pl-3 mb-5">
+            Quick Links
+          </h2>
+          <div class="space-y-3 font-tech text-sm">
+            <a href="https://drive.google.com" target="_blank" rel="noopener noreferrer"
+              class="group flex items-center justify-between p-3 rounded-lg bg-cyber-bg/50 border border-slate-800/80 hover:border-brand-500/30 hover:bg-brand-950/10 transition-all">
+              <span class="text-slate-300 group-hover:text-brand-500 transition-colors">University Drive Access</span>
+              <span
+                class="text-xs text-brand-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
+            </a>
+            <a href="https://classroom.google.com" target="_blank" rel="noopener noreferrer"
+              class="group flex items-center justify-between p-3 rounded-lg bg-cyber-bg/50 border border-slate-800/80 hover:border-brand-500/30 hover:bg-brand-950/10 transition-all">
+              <span class="text-slate-300 group-hover:text-brand-500 transition-colors">Classroom Portal</span>
+              <span
+                class="text-xs text-brand-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
+            </a>
+            <a href="https://docs.google.com" target="_blank" rel="noopener noreferrer"
+              class="group flex items-center justify-between p-3 rounded-lg bg-cyber-bg/50 border border-slate-800/80 hover:border-brand-500/30 hover:bg-brand-950/10 transition-all">
+              <span class="text-slate-300 group-hover:text-brand-500 transition-colors">Shared Document Center</span>
+              <span
+                class="text-xs text-brand-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Labs Status -->
+        <div class="bg-cyber-card border border-slate-800 rounded-xl p-6 shadow-xl">
+          <h2
+            class="text-md font-semibold text-white font-tech tracking-wider uppercase border-l-2 border-brand-500 pl-3 mb-5">
+            Engineering Labs Status
+          </h2>
+          <div class="space-y-4">
+            <div class="flex items-center justify-between p-3 rounded-lg bg-cyber-bg/50 border border-slate-800/80">
+              <div class="flex items-center gap-3">
+                <span class="relative flex h-2 w-2">
+                  <span
+                    class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                </span>
+                <span class="text-sm font-medium">Robotics & Automation Lab</span>
+              </div>
+              <span
+                class="text-[10px] font-mono text-emerald-400 px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">ONLINE</span>
+            </div>
+
+            <div class="flex items-center justify-between p-3 rounded-lg bg-cyber-bg/50 border border-slate-800/80">
+              <div class="flex items-center gap-3">
+                <span class="relative flex h-2 w-2">
+                  <span
+                    class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                </span>
+                <span class="text-sm font-medium">Embedded Systems & PLC Lab</span>
+              </div>
+              <span
+                class="text-[10px] font-mono text-emerald-400 px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">ONLINE</span>
+            </div>
+
+            <div class="flex items-center justify-between p-3 rounded-lg bg-cyber-bg/50 border border-slate-800/80">
+              <div class="flex items-center gap-3">
+                <span class="relative flex h-2 w-2">
+                  <span
+                    class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
+                </span>
+                <span class="text-sm font-medium">Control Systems Lab</span>
+              </div>
+              <span
+                class="text-[10px] font-mono text-amber-400 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20">CALIBRATING</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contacts -->
+        <div class="bg-cyber-card border border-slate-800 rounded-xl p-6 shadow-xl">
+          <h2
+            class="text-md font-semibold text-white font-tech tracking-wider uppercase border-l-2 border-brand-500 pl-3 mb-5">
+            Department Contacts
+          </h2>
+          <div class="space-y-4 text-sm">
+            <div>
+              <span class="text-slate-500 block text-xs uppercase tracking-wider">Department Office</span>
+              <span class="text-slate-300 block font-medium mt-0.5">Building C, Room 402</span>
+              <span class="text-slate-400 block text-xs">Mon – Fri: 08:30 – 16:30</span>
+            </div>
+            <div>
+              <span class="text-slate-500 block text-xs uppercase tracking-wider">Program Coordinator</span>
+              <span class="text-slate-300 block font-medium mt-0.5">Dr. Evelyn Vance</span>
+              <span class="text-slate-400 block text-xs">Email: <a href="mailto:mechatronics.coord@university.edu"
+                  class="hover:underline text-brand-400">mechatronics.coord@university.edu</a></span>
+            </div>
+            <div>
+              <span class="text-slate-500 block text-xs uppercase tracking-wider">Administrative Contact</span>
+              <span class="text-slate-400 block text-xs mt-0.5">Phone: +1 (555) 102-4022</span>
+              <span class="text-slate-400 block text-xs">Email: <a href="mailto:mechatronics.office@university.edu"
+                  class="hover:underline text-brand-400">mechatronics.office@university.edu</a></span>
+            </div>
+          </div>
+        </div>
+
+      </aside>
+
+    </main>
+  </div>
+
+  <footer class="w-full mt-16 border-t border-slate-800/80 bg-cyber-card/60 backdrop-blur-md py-8">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <p class="text-xs text-slate-500">
+        &copy; 2026 Department of Mechatronics Engineering. All resources provided in accordance with official program
+        bylaws.
+      </p>
+    </div>
+  </footer>
+
+  <!-- SCRIPT LOGIC -->
+  <script src="data/database.js"></script>
+  <script>
+    const portalData = window.database || { academicRegulations: [], forms: [], curriculumDocuments: [], faq: [] };
+
+    let activeTab = 'academicRegulations';
+    let searchQuery = '';
+
+    const tabTitles = {
+      academicRegulations: 'Academic Regulations',
+      forms: 'Student Forms',
+      curriculumDocuments: 'Curriculum & Documents',
+      faq: 'Frequently Asked Questions (FAQs)'
+    };
+
+    const contentContainer = document.getElementById('content-container');
+    const resultsCount = document.getElementById('results-count');
+    const searchInput = document.getElementById('live-search');
+    const tabHeaders = document.getElementById('portal-tabs');
+
+    function setupFaqAccordion() {
+      contentContainer.addEventListener('click', (e) => {
+        const header = e.target.closest('.faq-header');
+        if (!header) return;
+
+        const item = header.closest('.faq-item');
+        const answer = item.querySelector('.faq-answer');
+        const icon = header.querySelector('.faq-icon');
+
+        document.querySelectorAll('.faq-item').forEach(otherItem => {
+          if (otherItem !== item) {
+            const otherAnswer = otherItem.querySelector('.faq-answer');
+            const otherIcon = otherItem.querySelector('.faq-icon');
+            if (otherAnswer && otherIcon) {
+              otherAnswer.style.maxHeight = null;
+              otherIcon.classList.remove('rotate-180');
+              otherItem.classList.remove('border-brand-500/50', 'bg-brand-950/20');
+            }
+          }
+        });
+
+        if (answer.style.maxHeight) {
+          answer.style.maxHeight = null;
+          icon.classList.remove('rotate-180');
+          item.classList.remove('border-brand-500/50', 'bg-brand-950/20');
+        } else {
+          answer.style.maxHeight = answer.scrollHeight + "px";
+          icon.classList.add('rotate-180');
+          item.classList.add('border-brand-500/50', 'bg-brand-950/20');
+        }
+      });
+    }
+
+    function renderContent() {
+      contentContainer.innerHTML = '';
+      const currentList = portalData[activeTab] || [];
+      const query = searchQuery.trim().toLowerCase();
+
+      const filtered = currentList.filter(item => {
+        if (!query) return true;
+        if (activeTab === 'faq') {
+          return item.question.toLowerCase().includes(query) || item.answer.toLowerCase().includes(query);
+        } else {
+          return (item.title && item.title.toLowerCase().includes(query)) ||
+            (item.description && item.description.toLowerCase().includes(query));
+        }
+      });
+
+      if (query) {
+        resultsCount.textContent = `Search matches: ${filtered.length} of ${currentList.length} items found under "${tabTitles[activeTab]}"`;
+      } else {
+        resultsCount.textContent = `Showing ${filtered.length} resources under "${tabTitles[activeTab]}"`;
+      }
+
+      if (filtered.length === 0) {
+        contentContainer.innerHTML = `
+          <div class="flex flex-col items-center justify-center py-16 text-center">
+            <h3 class="text-sm font-semibold text-slate-300">No resources found</h3>
+            <p class="text-xs text-slate-500 mt-1">Try another search term or switch tabs.</p>
+          </div>
+        `;
+        return;
+      }
+
+      filtered.forEach(item => {
+        if (activeTab === 'faq') {
+          const card = document.createElement('div');
+          card.className = "faq-item border border-slate-800 bg-slate-900/30 rounded-xl overflow-hidden transition-all duration-300 hover:border-brand-500/20";
+          card.innerHTML = `
+            <button class="faq-header w-full flex items-center justify-between p-5 text-left font-tech text-slate-100 hover:text-brand-400 focus:outline-none">
+              <span class="font-medium pr-4 text-sm sm:text-base">${item.question}</span>
+              <svg class="faq-icon w-5 h-5 text-brand-500 transform transition-transform duration-300 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+              <div class="p-5 pt-0 text-slate-400 border-t border-slate-800/40 text-xs sm:text-sm leading-relaxed">
+                ${item.answer}
+              </div>
+            </div>
+          `;
+          contentContainer.appendChild(card);
+        } else {
+          // Fixed path calculation to accept both item.url and item.link safely
+          const itemLink = item.url || item.link || '#';
+
+          const card = document.createElement('a');
+          card.href = itemLink;
+          card.target = "_blank";
+          card.rel = "noopener noreferrer";
+          card.className = "group relative block border border-slate-800 bg-cyber-card/40 p-5 rounded-xl transition-all duration-300 hover:border-brand-500/40 hover:bg-brand-950/10 hover:-translate-y-0.5";
+
+          const glow = document.createElement('div');
+          glow.className = "absolute left-0 top-0 bottom-0 w-1 bg-brand-500 scale-y-0 group-hover:scale-y-100 rounded-l-xl transition-transform duration-300 origin-top";
+          card.appendChild(glow);
+
+          let typeIcon = '';
+          if (activeTab === 'academicRegulations') {
+            typeIcon = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />`;
+          } else if (activeTab === 'forms') {
+            typeIcon = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />`;
+          } else {
+            typeIcon = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />`;
+          }
+
+          const innerContent = document.createElement('div');
+          innerContent.className = "space-y-2";
+          innerContent.innerHTML = `
+            <div class="flex items-start gap-4">
+              <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-brand-500 shrink-0 group-hover:text-brand-400 group-hover:border-brand-500/20 transition-colors">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  ${typeIcon}
+                </svg>
+              </div>
+              <div class="w-full">
+                <h4 class="font-tech text-white text-sm sm:text-base font-semibold group-hover:text-brand-500 transition-colors duration-300 flex items-center gap-1.5 flex-wrap">
+                  <span>${item.title}</span>
+                  <span class="text-xs text-brand-400 opacity-60 group-hover:opacity-100 transition-all font-mono inline-block group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                </h4>
+                <p class="text-slate-400 text-xs sm:text-sm mt-1 font-light leading-relaxed group-hover:text-slate-300 transition-colors">
+                  ${item.description ? item.description : 'Click to open resource link in a new browser tab.'}
+                </p>
+              </div>
+            </div>
+          `;
+
+          card.appendChild(innerContent);
+          contentContainer.appendChild(card);
+        }
+      });
+    }
+
+    function setActiveTab(tabName) {
+      if (tabName === activeTab) return;
+      activeTab = tabName;
+
+      document.querySelectorAll('.tab-link').forEach(btn => {
+        const match = btn.getAttribute('data-tab') === tabName;
+        if (match) {
+          btn.className = "tab-link active-tab flex-1 min-w-[120px] py-4 px-3 text-center border-b-2 border-brand-500 font-tech text-xs sm:text-sm font-medium text-brand-400 hover:text-brand-300 transition-all duration-200";
+        } else {
+          btn.className = "tab-link flex-1 min-w-[120px] py-4 px-3 text-center border-b-2 border-transparent font-tech text-xs sm:text-sm font-medium text-slate-400 hover:text-slate-200 hover:border-slate-700 transition-all duration-200";
+        }
+      });
+
+      renderContent();
+    }
+
+    tabHeaders.addEventListener('click', (e) => {
+      const btn = e.target.closest('.tab-link');
+      if (btn) {
+        setActiveTab(btn.getAttribute('data-tab'));
+      }
+    });
+
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderContent();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        searchInput.value = '';
+        searchQuery = '';
+        searchInput.blur();
+        renderContent();
+      }
+    });
+
+    setupFaqAccordion();
+    renderContent();
+  </script>
+</body>
+
+</html>
