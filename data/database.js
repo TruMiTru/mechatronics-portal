@@ -14,23 +14,23 @@ const database = {
     { title: "HAW_Admission and selection regulations.pdf", url: "https://drive.google.com/file/d/1Wy-EhJkNiy4BN6tvqSpH9ADiaQn1YWSD/view?usp=drivesdk" },
     { title: "HAW_General Course and Examination Regulations.pdf", url: "https://drive.google.com/file/d/1ZnSs0yf3dfuOvu5Uvu-5Ph02n9uT3xjG/view?usp=drivesdk" }
   ],
-forms: [
-  {
-    title: "Exam Postponement Request Form",
-    link: "/forms/exam_postponement_request.pdf",
-    description: "Form to request rescheduling of final exams due to documented medical or family emergencies."
-  },
-  {
-    title: "Capstone Project Registration & Proposal Form",
-    link: "/forms/capstone_project_registration.pdf",
-    description: "Form for registering senior year mechatronics design project title, advisor, and team members."
-  },
-  {
-    title: "Graduation Requirements Audit Checklist",
-    link: "/forms/graduation_audit_checklist.pdf",
-    description: "Self-assessment sheet to verify completion of core credits, electives, and internship hours prior to graduation."
-  }
-],
+  forms: [
+    {
+      title: "Exam Postponement Request Form",
+      link: "/forms/exam_postponement_request.pdf",
+      description: "Form to request rescheduling of final exams due to documented medical or family emergencies."
+    },
+    {
+      title: "Capstone Project Registration & Proposal Form",
+      link: "/forms/capstone_project_registration.pdf",
+      description: "Form for registering senior year mechatronics design project title, advisor, and team members."
+    },
+    {
+      title: "Graduation Requirements Audit Checklist",
+      link: "/forms/graduation_audit_checklist.pdf",
+      description: "Self-assessment sheet to verify completion of core credits, electives, and internship hours prior to graduation."
+    }
+  ],
   curriculumDocuments: [
     {
       title: "Mechatronics Engineering Curriculum Map (2024 - 2028)",
@@ -48,20 +48,20 @@ forms: [
       description: "Essential information regarding lab safety, campus facilities, student organizations, and academic support."
     }
   ],
-    faq: [
-      {
-        question: "How many credits are required to graduate from the Mechatronics Engineering program?",
-        answer: "A minimum of 140 credits is required. This includes 52 credits of core engineering courses, 30 credits of basic math and sciences, 18 credits of general education, 28 credits of electives, and a 12-credit senior capstone project."
-      },
-      {
-        question: "When and how do I register for the required industrial internship?",
-        answer: "Students are eligible to register for the internship after completing at least 90 credits (typically during the summer after their third year). You must submit the Internship Placement form and obtain approval from the Internship Coordinator before commencing work."
-      },
-      {
-        question: "What is the policy for failing a prerequisite course?",
-        answer: "If you fail a prerequisite course, you cannot enroll in the follow-on course. You must retake and pass the failed course in a subsequent semester, which may affect your graduation timeline. Prerequisite waivers are granted only under exceptional circumstances."
-      }
-    ]
+  faq: [
+    {
+      question: "How many credits are required to graduate from the Mechatronics Engineering program?",
+      answer: "A minimum of 140 credits is required. This includes 52 credits of core engineering courses, 30 credits of basic math and sciences, 18 credits of general education, 28 credits of electives, and a 12-credit senior capstone project."
+    },
+    {
+      question: "When and how do I register for the required industrial internship?",
+      answer: "Students are eligible to register for the internship after completing at least 90 credits (typically during the summer after their third year). You must submit the Internship Placement form and obtain approval from the Internship Coordinator before commencing work."
+    },
+    {
+      question: "What is the policy for failing a prerequisite course?",
+      answer: "If you fail a prerequisite course, you cannot enroll in the follow-on course. You must retake and pass the failed course in a subsequent semester, which may affect your graduation timeline. Prerequisite waivers are granted only under exceptional circumstances."
+    }
+  ]
 };
 // Assign to window object to allow dynamic loading on both local server and file:// protocols
 if (typeof window !== 'undefined') {
